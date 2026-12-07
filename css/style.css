@@ -16,3 +16,19 @@ header{
     color: white;
     font-size: 26px;
 }
+
+#links{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+#links li a{
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+#links li a:hover{
+    color:  #F5A623;
+}
