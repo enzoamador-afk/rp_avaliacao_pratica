@@ -40,3 +40,8 @@ header{
     flex-direction: column;
     padding-left: 5rem;
 }
+
+#indentificadorInicio{
+    color: #F5A623;
+    font-size: bold 14px;
+}
