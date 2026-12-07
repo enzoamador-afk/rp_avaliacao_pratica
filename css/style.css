@@ -48,3 +48,9 @@ header{
     color: #F5A623;
     font-size: bold 14px;
 }
+
+h1{
+    color: white;
+    font-size: 40px;
+    max-width: 750px;
+}
