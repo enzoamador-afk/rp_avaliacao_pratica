@@ -1,0 +1,18 @@
+*{
+    margin: 0rem;
+    padding: 0rem;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #102A43;
+    height: 5rem;
+}
+
+#devConnect{
+    color: white;
+    font-size: 26px;
+}
