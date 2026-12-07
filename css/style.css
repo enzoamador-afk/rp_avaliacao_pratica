@@ -10,6 +10,8 @@ header{
     align-items: center;
     background-color: #102A43;
     height: 5rem;
+    padding-right: 5rem;
+    padding-left: 5rem;
 }
 
 #devConnect{
@@ -39,6 +41,7 @@ header{
     display: flex;
     flex-direction: column;
     padding-left: 5rem;
+    padding-top: 3rem;
 }
 
 #indentificadorInicio{
