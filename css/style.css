@@ -11,8 +11,7 @@ header{
     align-items: center;
     background-color: #102A43;
     height: 5rem;
-    padding-right: 5rem;
-    padding-left: 5rem;
+    padding: 0rem 5rem;
 }
 
 #devConnect{
@@ -75,4 +74,19 @@ h1{
 
 .info2{
     color: white;
+}
+
+#btn1{
+    background-color: #F5A623;
+    padding: 12px 22px;
+    border-radius: 6px;
+    max-width: max-content;
+    border: 0;
+    margin: 2rem 0rem;
+}
+
+#btn1 a{
+    color: #102A43;
+    text-decoration: none;
+    font-size: bold 15px;
 }
