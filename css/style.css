@@ -89,3 +89,23 @@ h1{
     text-decoration: none;
     font-size: bold 15px;
 }
+
+#programacao{
+    background-color: #F4F6F9;
+    align-items: center;
+}
+
+#tituloProgramacao{
+    font-size: 30px;
+    color: #102A43;
+}
+
+#txtApoioProgramacao{
+    font-size: 15px;
+    color: #475569;
+}
+
+#divzona2{
+    display: flex;
+    gap: 2rem;
+}
