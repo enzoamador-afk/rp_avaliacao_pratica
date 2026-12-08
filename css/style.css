@@ -114,5 +114,34 @@ h1{
 
 #divzona2{
     display: flex;
-    gap: 2rem;
+    gap: 20px;
+}
+
+.divzinhas2{
+    background-color: white;
+    width: 22rem;
+    min-height: 220px;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.infoCards1{
+    color: #D97706;
+}
+
+.infoCards2{
+    font-size: 18px;
+    color: #102A43;
+    margin: 1rem 0rem;
+}
+
+.infoCards3{
+    font-size: 14px;
+    color: #475569;
+    margin: 0rem 0rem 2rem 0rem;
+}
+
+.infoCards4{
+    font-size: 13px;
 }
