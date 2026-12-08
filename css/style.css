@@ -97,16 +97,19 @@ h1{
 #programacao{
     background-color: #F4F6F9;
     align-items: center;
+    padding: 3rem 5rem;
 }
 
 #tituloProgramacao{
     font-size: 30px;
     color: #102A43;
+    margin-bottom: 1rem;
 }
 
 #txtApoioProgramacao{
     font-size: 15px;
     color: #475569;
+    margin-bottom: 2rem;
 }
 
 #divzona2{
