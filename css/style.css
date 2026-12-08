@@ -62,3 +62,17 @@ h1{
     font-size: 1rem;
     max-width: 700px;
 }
+
+#divzona{
+    display: flex;
+    padding-top: 2rem;
+    gap: 2rem;
+}
+
+.info1{
+    color: #F5A623;
+}
+
+.info2{
+    color: white;
+}
