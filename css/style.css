@@ -90,6 +90,10 @@ h1{
     font-size: bold 15px;
 }
 
+#btn1:hover{
+    background-color: #E09612;
+}
+
 #programacao{
     background-color: #F4F6F9;
     align-items: center;
